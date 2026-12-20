@@ -17,7 +17,7 @@ let auctionItems = []; // CSV에서 로드된 전체 16명의 선수 목록
 let initialAuctionItems = []; // 초기 경매 아이템 상태 저장용 (순서 고정)
 let connectedPlayers = {};
 let spectators = {}; // 관전자 관리용 객체 추가
-const MAX_PLAYERS = 4;
+const MAX_PLAYERS = 3;
 
 let gameState = {
     phase: 'Lobby',                     // 'Lobby', 'Wait_Next_Item', 'Bidding_Main', 'Bidding_Failed', 'Finished'
